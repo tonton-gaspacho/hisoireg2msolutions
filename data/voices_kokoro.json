@@ -1,0 +1,31 @@
+{
+  "engine": "marxnight_hybrid",
+  "kokoro": {
+    "model_path": "models/kokoro-v1.0.onnx",
+    "voices_path": "models/voices-v1.0.bin",
+    "lang": "fr-fr",
+    "sample_rate": 24000,
+    "default_speed": 0.90
+  },
+  "piper": {
+    "model_path": "models/fr_FR-tom-medium.onnx",
+    "length_scale": 1.00
+  },
+  "pauses_ms": {
+    "sentence": 180,
+    "paragraph": 600,
+    "duo_child": 4000
+  },
+  "voices": {
+    "Fr_female": {
+      "backend": "kokoro",
+      "voice": "ff_siwis",
+      "description": "Voix féminine Kokoro (100% ff_siwis)"
+    },
+    "Fr_male": {
+      "backend": "piper",
+      "voice": "fr_FR-tom-medium",
+      "description": "Voix masculine Piper TTS (fr_FR-tom-medium.onnx)"
+    }
+  }
+}

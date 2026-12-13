@@ -1,0 +1,12 @@
+{
+  "univers": {
+    "lieu": "Une école de ninjas cachée dans une forêt de bambous",
+    "ton": "rêveur et drôle"
+  },
+  "regles_parents": {
+    "interdits": ["animal blessé ou maltraité", "combats violents", "échec dont on se moque"],
+    "valeurs_a_glisser": ["la persévérance", "le respect des animaux"],
+    "sensibilite": "haute",
+    "duree_lecture_minutes": 8
+  }
+}

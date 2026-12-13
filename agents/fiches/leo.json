@@ -1,0 +1,12 @@
+{
+  "univers": {
+    "lieu": "Un village fortifié au pied d'un château",
+    "ton": "tendre et drôle"
+  },
+  "regles_parents": {
+    "interdits": ["monstres effrayants", "se perdre seul dans le noir", "séparation d'avec ses parents"],
+    "valeurs_a_glisser": ["le courage à petits pas", "oser poser des questions"],
+    "sensibilite": "haute",
+    "duree_lecture_minutes": 5
+  }
+}

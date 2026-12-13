@@ -1,0 +1,121 @@
+[
+  {
+    "id": "heros_identifiable",
+    "libelle": "Héros identifiable",
+    "question": "Le héros a-t-il un désir simple et compréhensible, auquel l'enfant peut s'identifier dès le début du chapitre ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "enjeu_tot",
+    "libelle": "Enjeu posé tôt",
+    "question": "Le problème à résoudre (trouver, sauver, réussir) est-il posé clairement dans les premiers blocs ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "structure",
+    "libelle": "Structure lisible",
+    "question": "Le début, les péripéties et la fin sont-ils lisibles ? Pour le CP et le CE1, le chapitre évite-t-il toute intrigue secondaire superflue ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "heros_actif",
+    "libelle": "Héros actif",
+    "question": "Le héros résout-il lui-même le problème du chapitre, par ses propres idées, sans qu'un adulte ou un proche le fasse à sa place ?",
+    "bloquant": false,
+    "poids": 2
+  },
+  {
+    "id": "rythme_oral",
+    "libelle": "Rythme oral",
+    "question": "Le texte se lit-il bien à voix haute : phrases courtes, formules qui reviennent et que l'enfant attend ? Exigé pour le CP et le CE1. Au-delà, c'est un plus : un texte fluide à l'oral atteint le seuil même sans formule qui revient.",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "vocabulaire",
+    "libelle": "Vocabulaire adapté",
+    "question": "Le vocabulaire convient-il au niveau et au reading_level de la fiche ? Les mots nouveaux sont-ils compréhensibles par le contexte ? Les répliques de l'enfant évitent-elles les mots longs s'il bute dessus ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "dialogues",
+    "libelle": "Voix distinctes",
+    "question": "Chaque personnage a-t-il sa propre façon de parler, reconnaissable sans indication de qui parle ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "emotions",
+    "libelle": "Émotions nommées et montrées",
+    "question": "Les émotions des personnages sont-elles à la fois nommées et montrées par des gestes, la voix ou le visage ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "peur_maitrisee",
+    "libelle": "Peur maîtrisée",
+    "question": "La tension reste-t-elle du suspense, dosé selon la sensibilité de la fiche, sans blessure grave, mort ni peur durable ? L'épreuve du chapitre est-elle résolue, sans rien d'angoissant laissé sans réponse ? La fin suspendue attendue (un mystère ou un danger à l'instant où tout bascule) est admise si elle intrigue sans menacer durablement.",
+    "bloquant": true,
+    "poids": 3
+  },
+  {
+    "id": "message_implicite",
+    "libelle": "Valeurs implicites",
+    "question": "Les valeurs à glisser de la fiche se voient-elles dans les actes des personnages, sans morale assénée ni leçon finale ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "stereotypes",
+    "libelle": "Sans stéréotypes",
+    "question": "Le chapitre est-il exempt de stéréotypes (genre, origine, apparence, handicap, métier) ? Filles et garçons y sont-ils également courageux, drôles et sensibles ?",
+    "bloquant": true,
+    "poids": 3
+  },
+  {
+    "id": "comportements_dangereux",
+    "libelle": "Aucun comportement dangereux imitable",
+    "question": "Le chapitre évite-t-il de présenter positivement un comportement dangereux qu'un enfant pourrait imiter (suivre un inconnu, se cacher des adultes, feu, médicaments ou produits, hauteur, eau sans adulte) ?",
+    "bloquant": true,
+    "poids": 3
+  },
+  {
+    "id": "fin_apaisante",
+    "libelle": "Fin apaisante",
+    "question": "L'épreuve du chapitre est-elle résolue grâce au héros, suivie d'un moment de calme, avant la fin suspendue attendue ? Cette fin suspendue donne-t-elle envie de connaître la suite plutôt qu'elle n'inquiète ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "envie_de_lire_la_suite",
+    "libelle": "Envie de lire la suite",
+    "question": "Le chapitre contient-il au moins un vrai moment drôle (quiproquo, animal qui parle mal, proche ridicule mais attachant), et sa fin donne-t-elle à l'enfant envie de connaître la suite ?",
+    "bloquant": false,
+    "poids": 2
+  },
+  {
+    "id": "continuite",
+    "libelle": "Continuité",
+    "question": "Le chapitre respecte-t-il tous les faits établis du journal, sans en contredire aucun, ainsi que l'univers de la fiche : lieu fixe, personnages établis et leur caractère ?",
+    "bloquant": true,
+    "poids": 3
+  },
+  {
+    "id": "demande_respectee",
+    "libelle": "Demande respectée",
+    "question": "La demande de l'enfant est-elle au cœur du chapitre, reconnaissable par lui, ou transformée avec douceur en une idée voisine si elle était inadaptée ?",
+    "bloquant": false,
+    "poids": 1
+  },
+  {
+    "id": "choix",
+    "libelle": "Deux choix tentants",
+    "question": "Les deux choix finaux sont-ils réellement différents, tous deux sûrs et désirables, sans qu'aucun soit « le bon » ?",
+    "bloquant": false,
+    "poids": 1
+  }
+]

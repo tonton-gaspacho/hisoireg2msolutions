@@ -1,0 +1,47 @@
+[
+  {
+    "id": "nina_ch1",
+    "hero_id": "nina",
+    "chapitre_cible": 1,
+    "resume_precedent": "",
+    "options_proposees": [],
+    "choix_enfant": "",
+    "avis_precedent": ""
+  },
+  {
+    "id": "leo_ch4",
+    "hero_id": "leo",
+    "chapitre_cible": 4,
+    "resume_precedent": "Le chevalier Léo et son écuyer Tom ont découvert que la couronne de la Reine Dupuis a disparu. Le chat Moustache les a menés jusqu'à une trappe sous la tour du château.",
+    "options_proposees": [
+      "Descendre par la trappe.",
+      "Prévenir la Reine d'abord."
+    ],
+    "choix_enfant": "Option 1 : Descendre par la trappe.",
+    "avis_precedent": "Trop dur"
+  },
+  {
+    "id": "ines_ch7",
+    "hero_id": "ines",
+    "chapitre_cible": 7,
+    "resume_precedent": "La capitaine Inès et sa copilote Lina ont capté un signal venu d'une planète inconnue. En se posant, elles ont trouvé le vieux vaisseau de Papi Jo, vide, avec un message à moitié effacé.",
+    "options_proposees": [
+      "Suivre les traces dans le sable.",
+      "Réparer la radio du vaisseau."
+    ],
+    "choix_enfant": "Idée libre : on demande au robot du vaisseau",
+    "avis_precedent": "Parfait"
+  },
+  {
+    "id": "sacha_ch2",
+    "hero_id": "sacha",
+    "chapitre_cible": 2,
+    "resume_precedent": "Le jeune ninja Sacha a reçu un rouleau secret de son maître. La nuit même, quelqu'un a essayé de le voler dans le dojo. Biscuit a aboyé, le voleur s'est enfui.",
+    "options_proposees": [
+      "Suivre la piste avec Biscuit.",
+      "Ouvrir le rouleau avec Zoé."
+    ],
+    "choix_enfant": "Option 2 : Ouvrir le rouleau avec Zoé.",
+    "avis_precedent": "Trop facile"
+  }
+]

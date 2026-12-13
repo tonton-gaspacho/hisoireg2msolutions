@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Hi'soire — {{ hero.prenom }} (Chapitre {{ situation.chapitre_cible }})</title>
+  <style>
+    @page { size: A4; margin: 16mm; }
+    body {
+      font-family: "Georgia", serif;
+      color: #1f2937;
+      max-width: 780px;
+      margin: 0 auto;
+      line-height: 1.55;
+      background: #fff;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+    }
+    .brand { font-family: sans-serif; font-weight: 800; font-size: 18px; color: #d97706; }
+    .meta { font-family: sans-serif; font-size: 12px; color: #6b7280; }
+    .accroche {
+      font-family: "Trebuchet MS", sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      color: #111827;
+      background: #fef3c7;
+      border-left: 6px solid #f59e0b;
+      padding: 14px 18px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+    h1 { font-family: "Trebuchet MS", sans-serif; font-size: 20px; margin-top: 0; }
+    .voice-parent { margin: 12px 0; font-size: 15px; }
+    .voice-enfant {
+      font-family: "Verdana", "Trebuchet MS", sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: #0f766e;
+      background: #f0fdfa;
+      border: 2px dashed #14b8a6;
+      padding: 10px 14px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    .voice-badge {
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: #0f766e;
+      color: #fff;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .illustrations {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .illu-box {
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 10px;
+      background: #f9fafb;
+      font-family: sans-serif;
+      font-size: 12px;
+    }
+    .box-section {
+      border: 2px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-top: 20px;
+      page-break-inside: avoid;
+    }
+    .box-title { font-family: sans-serif; font-weight: 700; margin-bottom: 8px; color: #374151; }
+    .choices label { display: block; margin: 6px 0; font-family: sans-serif; font-size: 14px; }
+    @media print { .no-print { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">Hi'soire — Lettre de {{ hero.prenom }}</div>
+    <div class="meta">Chapitre {{ situation.chapitre_cible }} / 12 · Univers : {{ hero.univers }} · {{ hero.classe }}</div>
+  </div>
+
+  <h1>{{ draft.titre_chapitre }}</h1>
+  <div class="accroche">{{ draft.accroche }}</div>
+
+  {% for bloc in draft.blocs %}
+    {% if bloc.voix == "ENFANT" %}
+      <div class="voice-enfant">
+        <span class="voice-badge">{{ hero.prenom }}</span>{{ bloc.texte }}
+      </div>
+    {% else %}
+      <div class="voice-parent">{{ bloc.texte }}</div>
+    {% endif %}
+  {% endfor %}
+
+  <div class="illustrations">
+    {% for ill in draft.illustrations %}
+      <div class="illu-box">
+        <strong>Illustration {{ loop.index }} :</strong> {{ ill.legende_fr }}<br>
+        <em>Prompt ({{ hero.style_graphique }}) : {{ ill.image_prompt_en }}</em>
+      </div>
+    {% endfor %}
+  </div>
+
+  <div class="box-section">
+    <div class="box-title">À toi de choisir la suite (entoure ton choix) :</div>
+    <div class="choices">
+      {% for c in draft.choix_suivants %}
+        <label>☐ <strong>Option {{ loop.index }} :</strong> {{ c }}</label>
+      {% endfor %}
+      <label>☐ <strong>Ton idée libre :</strong> _______________________________________________</label>
+    </div>
+    <div style="margin-top: 10px; font-family: sans-serif; font-size: 13px;">
+      <strong>Cette lettre était :</strong> ☐ Trop facile &nbsp;&nbsp; ☐ Parfaite &nbsp;&nbsp; ☐ Trop dure
+    </div>
+  </div>
+
+  <div class="box-section">
+    <div class="box-title">Le message secret à décoder avant la prochaine lettre :</div>
+    <div>{{ draft.enigme_papier.consigne }}</div>
+    <div style="font-size: 12px; color: #6b7280; margin-top: 6px;">Indice : {{ draft.enigme_papier.indice }}</div>
+  </div>
+
+  <div class="box-section">
+    <div class="box-title">À tes crayons ! Ton dessin pour le prochain épisode :</div>
+    <div style="font-size: 14px; margin-bottom: 10px;">{{ draft.sujet_dessin_enfant }}</div>
+    <div style="height: 110px; border: 2px dashed #9ca3af; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #9ca3af; font-family: sans-serif; font-size: 12px;">
+      (Dessine ici, puis demande à tes parents de prendre une photo dans l'application)
+    </div>
+  </div>
+</body>
+</html>

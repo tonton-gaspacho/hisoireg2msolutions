@@ -1,0 +1,50 @@
+[
+  {
+    "id": "leo",
+    "prenom": "Léo",
+    "age": 6,
+    "classe": "CP",
+    "niveau_lecture": "Déchiffre des mots simples, syllabe par syllabe",
+    "apparence": "Cheveux bruns bouclés, lunettes rondes rouges, une dent en moins",
+    "caractere": "Prudent, curieux, pose mille questions",
+    "univers": "Médiéval",
+    "style_graphique": "BD européenne",
+    "proches": ["Sa maîtresse Mme Dupuis", "son copain Tom", "son chat Moustache"]
+  },
+  {
+    "id": "ines",
+    "prenom": "Inès",
+    "age": 7,
+    "classe": "CE1",
+    "niveau_lecture": "Lit des phrases courtes, lentement",
+    "apparence": "Cheveux noirs longs en tresse, taches de rousseur, salopette jaune",
+    "caractere": "Fonceuse, drôle, déteste perdre",
+    "univers": "Espace",
+    "style_graphique": "Comic US",
+    "proches": ["Sa grande sœur Lina", "son papi Jo"]
+  },
+  {
+    "id": "sacha",
+    "prenom": "Sacha",
+    "age": 7,
+    "classe": "CE1",
+    "niveau_lecture": "Lit couramment, mais se décourage vite",
+    "apparence": "Cheveux blonds courts, pansement sur le genou, sweat à capuche vert",
+    "caractere": "Rêveur, inventif, ami des animaux",
+    "univers": "Ninja",
+    "style_graphique": "Manga",
+    "proches": ["Sa copine Zoé", "son chien Biscuit"]
+  },
+  {
+    "id": "nina",
+    "prenom": "Nina",
+    "age": 9,
+    "classe": "CM1",
+    "niveau_lecture": "Lit seule des textes courts, bute sur les mots longs",
+    "apparence": "Cheveux roux mi-longs, bandana bleu, sac à dos trop grand",
+    "caractere": "Téméraire, bavarde, collectionne les cailloux",
+    "univers": "Aventure",
+    "style_graphique": "BD européenne",
+    "proches": ["Son petit frère Malo", "sa mamie Rose"]
+  }
+]

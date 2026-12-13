@@ -1,0 +1,12 @@
+[
+  {"enfant": "Nina", "univers": "Aventure", "chapitre": "1 / 12", "statut": "Lettre à générer", "attente": "Les agents", "derniere_lettre": null, "relances": 0, "histoires_terminees": 0},
+  {"enfant": "Léo", "univers": "Médiéval", "chapitre": "4 / 12", "statut": "Lettre à générer", "attente": "Les agents", "derniere_lettre": "2026-12-05", "relances": 0, "histoires_terminees": 0},
+  {"enfant": "Inès", "univers": "Espace", "chapitre": "7 / 12", "statut": "Lettre à générer", "attente": "Les agents", "derniere_lettre": "2026-12-04", "relances": 0, "histoires_terminees": 1},
+  {"enfant": "Sacha", "univers": "Ninja", "chapitre": "2 / 12", "statut": "Lettre à générer", "attente": "Les agents", "derniere_lettre": "2026-12-05", "relances": 0, "histoires_terminees": 0},
+  {"enfant": "Lou", "univers": "Médiéval", "chapitre": "9 / 12", "statut": "Lettre à relire", "attente": "Le gestionnaire", "derniere_lettre": "2026-12-04", "relances": 0, "histoires_terminees": 1},
+  {"enfant": "Adam", "univers": "Espace", "chapitre": "1 / 12", "statut": "Lettre à envoyer", "attente": "Le gestionnaire", "derniere_lettre": null, "relances": 0, "histoires_terminees": 0},
+  {"enfant": "Hugo", "univers": "Aventure", "chapitre": "3 / 12", "statut": "En attente du choix", "attente": "La famille", "derniere_lettre": "2026-12-09", "relances": 0, "histoires_terminees": 0},
+  {"enfant": "Jade", "univers": "Ninja", "chapitre": "6 / 12", "statut": "À relancer", "attente": "La famille", "derniere_lettre": "2026-11-30", "relances": 0, "histoires_terminees": 0},
+  {"enfant": "Noé", "univers": "Vie quotidienne", "chapitre": "5 / 12", "statut": "En pause", "attente": "La famille", "derniere_lettre": "2026-11-07", "relances": 3, "histoires_terminees": 0},
+  {"enfant": "Maya", "univers": "Aventure", "chapitre": "12 / 12", "statut": "Terminée", "attente": "Rien", "derniere_lettre": "2026-12-02", "relances": 0, "histoires_terminees": 2}
+]

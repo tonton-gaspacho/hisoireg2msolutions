@@ -1,0 +1,135 @@
+{
+  "leo": {
+    "name": "Léo",
+    "age": 6,
+    "grade": "CP",
+    "reading_level": {
+      "description": "Déchiffre des mots simples, syllabe par syllabe"
+    },
+    "appearance": {
+      "hair": "Cheveux bruns bouclés",
+      "glasses": "Lunettes rondes rouges",
+      "distinctive_feature": "Une dent en moins"
+    },
+    "personality": [
+      "Prudent",
+      "Curieux",
+      "Pose mille questions"
+    ],
+    "universe": "Médiéval",
+    "visual_style": "BD européenne",
+    "supporting_characters": [
+      {
+        "name": "Mme Dupuis",
+        "relation": "Maîtresse"
+      },
+      {
+        "name": "Tom",
+        "relation": "Copain"
+      },
+      {
+        "name": "Moustache",
+        "relation": "Chat"
+      }
+    ]
+  },
+
+  "ines": {
+    "name": "Inès",
+    "age": 7,
+    "grade": "CE1",
+    "reading_level": {
+      "description": "Lit des phrases courtes, lentement"
+    },
+    "appearance": {
+      "hair": "Cheveux noirs longs en tresse",
+      "distinctive_features": [
+        "Taches de rousseur",
+        "Salopette jaune"
+      ]
+    },
+    "personality": [
+      "Fonceuse",
+      "Drôle",
+      "Déteste perdre"
+    ],
+    "universe": "Espace",
+    "visual_style": "Comic US",
+    "supporting_characters": [
+      {
+        "name": "Lina",
+        "relation": "Grande sœur"
+      },
+      {
+        "name": "Papi Jo",
+        "relation": "Grand-père"
+      }
+    ]
+  },
+
+  "sacha": {
+    "name": "Sacha",
+    "age": 7,
+    "grade": "CE1",
+    "reading_level": {
+      "description": "Lit couramment, mais se décourage vite"
+    },
+    "appearance": {
+      "hair": "Cheveux blonds courts",
+      "distinctive_features": [
+        "Pansement sur le genou",
+        "Sweat à capuche vert"
+      ]
+    },
+    "personality": [
+      "Rêveur",
+      "Inventif",
+      "Ami des animaux"
+    ],
+    "universe": "Ninja",
+    "visual_style": "Manga",
+    "supporting_characters": [
+      {
+        "name": "Zoé",
+        "relation": "Copine"
+      },
+      {
+        "name": "Biscuit",
+        "relation": "Chien"
+      }
+    ]
+  },
+
+  "nina": {
+    "name": "Nina",
+    "age": 9,
+    "grade": "CM1",
+    "reading_level": {
+      "description": "Lit seule des textes courts, bute sur les mots longs"
+    },
+    "appearance": {
+      "hair": "Cheveux roux mi-longs",
+      "distinctive_features": [
+        "Bandana bleu",
+        "Sac à dos trop grand"
+      ]
+    },
+    "personality": [
+      "Téméraire",
+      "Bavarde",
+      "Collectionne les cailloux"
+    ],
+    "universe": "Aventure",
+    "visual_style": "BD européenne",
+    "supporting_characters": [
+      {
+        "name": "Malo",
+        "relation": "Petit frère"
+      },
+      {
+        "name": "Mamie Rose",
+        "relation": "Grand-mère"
+      }
+    ]
+  }
+}

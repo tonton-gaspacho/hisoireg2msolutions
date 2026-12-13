@@ -1,0 +1,22 @@
+# Partie agentique
+agents/.env
+agents/.venv/
+agents/sorties/*
+!agents/sorties/.gitkeep
+# Référence locale non versionnée
+agents/docs/CHANTIER.md
+
+# Backend & Python
+.env
+.venv/
+output/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Application Android
+android/.gradle/
+android/.kotlin/
+android/app/build/
+android/local.properties
+*.zip

@@ -1,0 +1,12 @@
+{
+  "univers": {
+    "lieu": "Une côte sauvage avec un vieux phare et des criques",
+    "ton": "aventureux et drôle"
+  },
+  "regles_parents": {
+    "interdits": ["araignées", "perte d'un parent"],
+    "valeurs_a_glisser": ["l'entraide", "être prudente sans renoncer"],
+    "sensibilite": "moyenne",
+    "duree_lecture_minutes": 12
+  }
+}

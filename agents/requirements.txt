@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+anthropic
+faster-whisper
+# faster-whisper 1.2.1 passe metadata_errors à av.open(), retiré dans PyAV 19 : à lever à la prochaine version de faster-whisper
+av<19
+python-dotenv
+pytest

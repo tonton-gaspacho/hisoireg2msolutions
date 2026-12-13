@@ -1,0 +1,12 @@
+{
+  "univers": {
+    "lieu": "Une station spatiale qui voyage de planète en planète",
+    "ton": "drôle et survolté"
+  },
+  "regles_parents": {
+    "interdits": ["accident grave de vaisseau", "se retrouver seule et perdue dans l'espace", "moqueries"],
+    "valeurs_a_glisser": ["savoir perdre", "l'entraide avec Lina"],
+    "sensibilite": "moyenne",
+    "duree_lecture_minutes": 8
+  }
+}
